@@ -1,0 +1,12 @@
+# Ambiente virtual do Python - MUITO IMPORTANTE ignorar
+venv/
+
+# Cache do Python
+__pycache__/
+*.pyc
+
+# ARQUIVO SECRETO - NUNCA ENVIE PARA O GITHUB
+serviceAccountKey.json
+
+# Arquivos de configuração do VS Code (opcional, mas boa prática)
+.vscode/

@@ -1,0 +1,103 @@
+body {
+  /* Garante que o body ocupe a tela inteira para centralizar o conteúdo */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #f4f1ea; /* Mesma cor de fundo do site principal */
+}
+
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  padding: 20px;
+}
+
+.login-box {
+  background-color: #fff;
+  padding: 2.5rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  width: 100%;
+  max-width: 400px;
+  border-top: 5px solid #3b0a0a; /* Detalhe vinho no topo */
+  
+  /* Animação de entrada */
+  animation: fadeInUp 0.8s ease-out forwards;
+}
+
+.login-logo {
+  height: 60px;
+  margin-bottom: 1rem;
+}
+
+.login-box h2 {
+  margin-bottom: 0.5rem;
+  color: #3b0a0a;
+  border-bottom: none; /* Remove a borda padrão do h2 */
+}
+
+.login-box p {
+  margin-bottom: 1.5rem;
+  color: #666;
+}
+
+.input-group {
+  text-align: left;
+  margin-bottom: 1.5rem;
+}
+
+.input-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+  color: #333;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 0.8rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+.login-box button {
+  width: 100%;
+  padding: 0.8rem;
+  font-size: 1.1rem;
+}
+
+.error-message {
+  color: #9d2b2b; /* Vermelho forte */
+  margin-top: 1rem;
+  font-weight: bold;
+  min-height: 1.2em; /* Reserva espaço para a mensagem não "pular" o layout */
+}
+
+.back-link {
+  display: block;
+  margin-top: 1.5rem;
+  color: #3b0a0a;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+
+/* Definição da animação */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

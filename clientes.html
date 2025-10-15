@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Clientes - Club Dollar</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Gloock&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header>
+    <h1>Club Dollar</h1>
+    <p class="subtitle">Gerenciamento de Clientes</p>
+  </header>
+  <nav>
+    <a href="index.html">Dashboard</a>
+  </nav>
+  <main>
+    <section class="form-section">
+      <h2>Cadastro / Atualização de Cliente</h2>
+      <form id="cliente-form">
+        <input type="hidden" id="cliente-id" />
+        <label for="nome">Nome Completo</label>
+        <input type="text" id="nome" required />
+        <label for="email">E-mail</label>
+        <input type="email" id="email" required />
+        <label for="telefone">Telefone</label>
+        <input type="tel" id="telefone" required />
+        <button type="submit" id="btn-salvar">Salvar</button>
+        <button type="button" id="btn-cancelar" style="display:none;">Cancelar</button>
+      </form>    
+    </section>
+    
+    <section class="search-section">
+      <h2>Buscar Cliente</h2>
+      <input type="text" id="search-nome" placeholder="Digite o nome para buscar" />
+      <button id="btn-buscar">Buscar</button>
+      <button id="btn-listar-todos">Listar Todos</button>
+    </section>
+    <section class="list-section">
+      <h2>Lista de Clientes</h2>
+      <table id="clientes-table">
+        <thead>
+          <tr>
+            <th>Nome</th>
+            <th>E-mail</th>
+            <th>Telefone</th>
+            <th class="actions">Ações</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+  </main>
+  <footer>
+    <p>© 2024 Club Dollar</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

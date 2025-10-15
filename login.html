@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - Club Dollar</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="login.styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Gloock&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div class="login-container">
+    <form id="login-form" class="login-box">
+      <img src="logo.png" alt="Logo Club Dollar" class="login-logo">
+      <h2>Acesso Restrito</h2>
+      <p>Área de gerenciamento de clientes.</p>
+      <div class="input-group">
+        <label for="password">Senha</label>
+        <input type="password" id="password" name="password" required>
+      </div>
+      <button type="submit">Entrar</button>
+      <p id="error-message" class="error-message"></p>
+      <a href="index.html" class="back-link">Voltar para o início</a>
+    </form>
+  </div>
+
+  <script>
+    document.getElementById('login-form').addEventListener('submit', function(event) {
+      event.preventDefault(); // Impede o envio padrão do formulário
+
+      const correctPassword = "esparta300"; // A mesma senha de antes
+      const enteredPassword = document.getElementById('password').value;
+      const errorMessage = document.getElementById('error-message');
+
+      if (enteredPassword === correctPassword) {
+        window.location.href = 'clientes.html';
+      } else {
+        errorMessage.textContent = 'Senha incorreta. Tente novamente.';
+        document.getElementById('password').value = '';
+      }
+    });
+  </script>
+</body>
+</html>
