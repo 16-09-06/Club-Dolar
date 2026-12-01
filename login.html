@@ -28,16 +28,11 @@
     document.getElementById('login-form').addEventListener('submit', function(event) {
       event.preventDefault(); // Impede o envio padrão do formulário
 
-      const correctPassword = "esparta300"; // A mesma senha de antes
-      const enteredPassword = document.getElementById('password').value;
+      // Autenticação ainda não implementada. A validação deve ser feita no servidor,
+      // nunca com uma senha escrita no código da página.
       const errorMessage = document.getElementById('error-message');
-
-      if (enteredPassword === correctPassword) {
-        window.location.href = 'clientes.html';
-      } else {
-        errorMessage.textContent = 'Senha incorreta. Tente novamente.';
-        document.getElementById('password').value = '';
-      }
+      errorMessage.textContent = 'Login em desenvolvimento.';
+      document.getElementById('password').value = '';
     });
   </script>
 </body>
